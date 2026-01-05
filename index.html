@@ -3,15 +3,90 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Visual Search Shopper - Snap & Buy</title>
+    <title>Visual Search Shopper - Snap, Search, Save</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
     <style>
-        body { text-align: center; }
-        .hero { padding: 50px 0; background: #f4f4f4; border-radius: 10px; margin-bottom: 30px; }
-        .btn { background: #28a745; color: white; padding: 15px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; }
+        /* Reset and Base Styles */
+        body { 
+            text-align: center; 
+            background-color: #ffffff; /* Ensure white background */
+            color: #333333; /* Ensure dark text */
+        }
+
+        /* Hero Section */
+        .hero { 
+            padding: 60px 20px; 
+            background-color: #f8f9fa; /* Light gray background */
+            border-radius: 15px; 
+            margin-top: 40px;
+            margin-bottom: 40px; 
+            border: 1px solid #e9ecef;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .hero h1 { 
+            color: #1a1a1a !important; 
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p { 
+            color: #4a4a4a !important; 
+            font-size: 1.25rem;
+            max-width: 600px;
+            margin: 0 auto 25px auto;
+        }
+
+        /* The Button */
+        .btn { 
+            display: inline-block;
+            background-color: #007bff; 
+            color: #ffffff !important; /* Force white text on button */
+            padding: 16px 32px; 
+            text-decoration: none; 
+            border-radius: 8px; 
+            font-weight: bold; 
+            font-size: 1.1rem;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+        }
+
+        /* Features Section */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+            text-align: left;
+        }
+
+        .feature-card {
+            padding: 20px;
+            border-radius: 10px;
+            background: #fff;
+            border: 1px solid #eee;
+        }
+
+        .feature-card h3 {
+            color: #007bff;
+            margin-top: 0;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #888;
+            border-top: 1px solid #eee;
+        }
     </style>
 </head>
 <body>
+
     <div class="hero">
         <h1>Visual Search Shopper</h1>
         <p>The ultimate browser extension to find products instantly using just a screenshot.</p>
@@ -19,25 +94,27 @@
     </div>
 
     <section>
-        <h2>How It Works</h2>
-        <div style="display: flex; gap: 20px; justify-content: center;">
-            <div>
-                <h3>1. Snap</h3>
-                <p>Snip any product you see on your screen.</p>
+        <h2>Smart Shopping Made Simple</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>📸 Instant Snip</h3>
+                <p>Select any item on your screen with our built-in precision cropping tool.</p>
             </div>
-            <div>
-                <h3>2. Search</h3>
-                <p>We use advanced visual search to find the best deals.</p>
+            <div class="feature-card">
+                <h3>🔍 Deep Search</h3>
+                <p>Powered by Bing Visual Search to find exact matches across 1000+ stores.</p>
             </div>
-            <div>
-                <h3>3. Save</h3>
-                <p>Buy from AliExpress or Amazon at the lowest price.</p>
+            <div class="feature-card">
+                <h3>💰 Best Prices</h3>
+                <p>Direct links to AliExpress, Amazon, and more to ensure you never overpay.</p>
             </div>
         </div>
     </section>
 
     <footer>
-        <p>&copy; 2026 Visual Search Shopper. Built for smart shoppers.</p>
+        <p>&copy; 2026 Visual Search Shopper. All rights reserved.</p>
+        <p>Helping you find what you love, for less.</p>
     </footer>
+
 </body>
 </html>
